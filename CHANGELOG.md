@@ -9,6 +9,7 @@ In a PR that changes something users will notice, add a line under **Unreleased*
 ### New
 
 - CustomAppIcon now works in the browser extension and userscript, where it changes the tab icon.
+- CookieFileLogin signs you in to Slack from a cookie file, so a declarative setup stays signed in.
 
 ## Build 163
 

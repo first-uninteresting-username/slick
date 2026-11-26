@@ -16,6 +16,7 @@ export const PLUGINS = [
   'ChatTabs',
   'ClearURLs',
   'Click2Load',
+  'CookieFileLogin',
   'CopyReacted',
   'CustomAppIcon',
   'CustomFonts',
